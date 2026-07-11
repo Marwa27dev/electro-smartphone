@@ -1,0 +1,37 @@
+@theme {
+  --color-primary: #1C1C1E;
+  --color-primary-light: #2C2C2E;
+  --color-primary-dark: #0A0A0B;
+
+  --color-accent: #FF6B00;
+  --color-accent-hover: #E55F00;
+  --color-accent-light: #FF8C33;
+
+  --color-text-primary: #F5F5F7;
+  --color-text-secondary: #AEAEB2;
+  --color-text-dark: #1C1C1E;
+
+  --color-card: rgba(255,255,255,0.05);
+  --color-card-hover: rgba(255,255,255,0.1);
+
+  --font-family-sans: Inter, system-ui, sans-serif;
+
+  --animate-fade-in: fadeIn 0.5s ease-in-out;
+  --animate-slide-up: slideUp 0.6s ease-out;
+  --animate-float: float 3s ease-in-out infinite;
+
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+
+  @keyframes slideUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+}
