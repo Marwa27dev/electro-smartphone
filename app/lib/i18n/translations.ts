@@ -21,6 +21,10 @@ export const localeDir: Record<Locale, 'ltr' | 'rtl'> = {
   ar: 'rtl',
 }
 
+type Statistic = { value: string; label: string }
+type TranslatedTestimonial = { id: number; name: string; date: string; text: string }
+type RepairInformation = { title: string; description: string }
+
 export const translations = {
   fr: {
     nav: {
@@ -31,114 +35,60 @@ export const translations = {
     },
     common: {
       callCta: '+212 664-671918',
-      openNow: 'Ouvert maintenant',
+      openNow: 'Appeler le magasin',
       whatsappMessage:
         'Bonjour, je souhaite obtenir des informations concernant la réparation de mon téléphone.',
-      whatsappTooltip: "💬 Besoin d'aide ?",
+      whatsappTooltip: "Besoin d'aide ?",
     },
-    hero: {
-      // Réservé si vous ajoutez du texte sur le Hero plus tard
-    },
+    hero: {},
     services: {
       titleLine1: 'Nos Services',
       titleLine2Highlight: 'de Réparation',
       subtitle:
-        'Des réparations professionnelles avec des pièces certifiées et une garantie.',
+        'Décrivez la panne et indiquez le modèle de votre appareil pour demander un devis.',
       items: [
         {
           id: 1,
           title: "Changement d'Écran",
           description:
-            "Écran fissuré ou tactile défectueux ? Remplacement avec une qualité proche de l'original.",
-          features: ['Garantie 6 mois', 'Pièces certifiées', 'Réparation rapide'],
+            "Écran fissuré ou problème tactile ? Indiquez le modèle de votre téléphone pour demander un devis.",
+          features: [] as string[],
         },
         {
           id: 2,
           title: 'Changement de Batterie',
           description:
-            "Retrouvez l'autonomie d'origine avec une batterie neuve et certifiée.",
-          features: ['Garantie 6 mois', 'Batterie certifiée', 'Performance optimale'],
+            "Autonomie réduite ou arrêts inattendus ? Décrivez les symptômes au magasin.",
+          features: [] as string[],
         },
         {
           id: 3,
           title: 'Réparation Caméra',
           description: 'Caméra floue, autofocus défectueux ou lentille endommagée ?',
-          features: ['Diagnostic gratuit', "Pièces d'origine", 'Tests complets'],
+          features: [] as string[],
         },
         {
           id: 4,
           title: 'Nettoyage & Connectique',
           description:
-            'Résolution des problèmes de charge et nettoyage professionnel des connecteurs.',
-          features: ['Nettoyage ultrason', 'Réparation connecteur', 'Garantie service'],
+            'Un problème de charge ou de connexion ? Décrivez la panne et indiquez le modèle de votre appareil.',
+          features: [] as string[],
         },
       ],
     },
     about: {
-      titlePrefix: 'Pourquoi',
-      titleHighlight: 'nous choisir',
-      titleSuffix: '?',
-      subtitle:
-        "L'excellence dans chaque réparation, la satisfaction de chaque client.",
-      features: [
-        {
-          title: 'Pièces Certifiées',
-          description:
-            "Nous utilisons uniquement des pièces originales ou certifiées de qualité équivalente à l'Apple.",
-        },
-        {
-          title: 'Réparation Express',
-          description:
-            "La plupart des réparations sont effectuées en moins d'une heure, sur place.",
-        },
-        {
-          title: 'Garantie 6 Mois',
-          description: "Toutes nos réparations sont garanties 6 mois pièces et main d'œuvre.",
-        },
-        {
-          title: '500+ Clients Satisfaits',
-          description: 'Plus de 500 clients nous ont fait confiance à Casablanca.',
-        },
-        {
-          title: 'Diagnostic Gratuit',
-          description: 'Nous diagnostiquons votre iPhone gratuitement avant toute réparation.',
-        },
-        {
-          title: 'Techniciens Experts',
-          description: 'Notre équipe est formée et certifiée pour la réparation iPhone.',
-        },
-      ],
-      stats: [
-        { value: '500+', label: 'iPhones Réparés' },
-        { value: '4.9/5', label: 'Note Google' },
-        { value: '6 mois', label: 'Garantie' },
-        { value: '1h', label: 'Temps Moyen' },
-      ],
+      titlePrefix: 'Votre demande',
+      titleHighlight: 'de réparation',
+      titleSuffix: '',
+      subtitle: 'Indiquez le modèle de votre appareil et décrivez la panne pour demander un devis.',
+      features: [] as RepairInformation[],
+      stats: [] as Statistic[],
     },
     testimonials: {
       titlePrefix: 'Ce que nos',
       titleHighlight: 'clients',
       titleSuffix: 'disent',
-      items: [
-        {
-          id: 1,
-          name: 'Karim B.',
-          date: '15 janvier 2026',
-          text: "Écran de mon iPhone 12 cassé, réparé en 45 minutes ! Prix très correct et travail soigné. Je recommande vivement.",
-        },
-        {
-          id: 2,
-          name: 'Sofia L.',
-          date: '3 février 2026',
-          text: 'Service impeccable, diagnostic offert et explications claires. Ma batterie tient beaucoup mieux maintenant.',
-        },
-        {
-          id: 3,
-          name: 'Mohamed R.',
-          date: '20 janvier 2026',
-          text: 'Après une chute, mon iPhone ne chargeait plus. Ils ont tout nettoyé et réparé en 1h. Parfait !',
-        },
-      ],
+      items: [] as TranslatedTestimonial[],
     },
     contact: {
       titlePrefix: 'Contactez-',
@@ -154,7 +104,7 @@ export const translations = {
         emailLabel: 'Email',
         emailValue: 'contact.electrosmartphone@gmail.com',
         hoursLabel: 'Horaires',
-        hoursValue: 'Lun-Dim: 9h00 - 19h00',
+        hoursValue: 'Horaires à confirmer par téléphone',
       },
       map: {
         expand: 'Agrandir',
@@ -173,10 +123,10 @@ export const translations = {
         messagePlaceholder: 'Décrivez votre problème...',
         submit: 'Envoyer le message',
         requiredAlert: 'Veuillez remplir tous les champs obligatoires',
-        successTitle: 'Votre demande a été transmise.',
+        successTitle: 'Votre message est prêt pour WhatsApp.',
         successSubtitle1: 'Merci de votre confiance.',
         successSubtitle2:
-          'Nous analysons votre demande et reviendrons vers vous dans les plus brefs délais.',
+          'Confirmez l’envoi dans WhatsApp pour transmettre votre demande.',
         notSpecified: 'Non spécifié',
         notProvided: 'Non renseigné',
       },
@@ -192,16 +142,16 @@ export const translations = {
       },
     },
     footer: {
-      description: 'Expert en réparation iPhone à Casablanca. Diagnostic offert, pièces certifiées.',
-      openNow: 'Ouvert maintenant',
+      description: 'Smartphones, accessoires, ordinateurs et réparation à Casablanca.',
+      openNow: 'Appeler le magasin',
       quickLinks: 'Liens rapides',
       servicesLink: 'Services',
       testimonialsLink: 'Avis',
       contactLink: 'Contact',
       contactTitle: 'Contact',
-      hours: 'Lun-Dim 9h-19h',
+      hours: 'Horaires à confirmer par téléphone',
       helpTitle: "Besoin d'aide ?",
-      helpSubtitle: 'Contactez-nous pour un diagnostic gratuit.',
+      helpSubtitle: 'Décrivez votre panne pour demander un devis.',
       helpCta: 'Envoyer un message',
       rights: 'Tous droits réservés.',
     },
@@ -216,106 +166,56 @@ export const translations = {
     },
     common: {
       callCta: '+212 664-671918',
-      openNow: 'Open now',
+      openNow: 'Call the shop',
       whatsappMessage: 'Hello, I would like information about repairing my phone.',
-      whatsappTooltip: '💬 Need help?',
+      whatsappTooltip: 'Need help?',
     },
     hero: {},
     services: {
       titleLine1: 'Our Repair',
       titleLine2Highlight: 'Services',
-      subtitle: 'Professional repairs with certified parts and a warranty.',
+      subtitle: 'Describe the issue and provide your device model to request a quote.',
       items: [
         {
           id: 1,
           title: 'Screen Replacement',
           description:
-            'Cracked screen or faulty touch response? Replacement with near-original quality.',
-          features: ['6-month warranty', 'Certified parts', 'Fast repair'],
+            'Cracked screen or a touch issue? Provide your phone model to request a quote.',
+          features: [] as string[],
         },
         {
           id: 2,
           title: 'Battery Replacement',
-          description: 'Get back your original battery life with a new, certified battery.',
-          features: ['6-month warranty', 'Certified battery', 'Optimal performance'],
+          description: 'Short battery life or unexpected shutdowns? Describe the symptoms to the shop.',
+          features: [] as string[],
         },
         {
           id: 3,
           title: 'Camera Repair',
           description: 'Blurry camera, faulty autofocus, or damaged lens?',
-          features: ['Free diagnostic', 'Original parts', 'Full testing'],
+          features: [] as string[],
         },
         {
           id: 4,
           title: 'Cleaning & Connectors',
-          description: 'Fixing charging issues and professional cleaning of connectors.',
-          features: ['Ultrasonic cleaning', 'Connector repair', 'Service warranty'],
+          description: 'Charging or connection issue? Describe the fault and provide your device model.',
+          features: [] as string[],
         },
       ],
     },
     about: {
-      titlePrefix: 'Why',
-      titleHighlight: 'choose us',
-      titleSuffix: '?',
-      subtitle: 'Excellence in every repair, satisfaction for every customer.',
-      features: [
-        {
-          title: 'Certified Parts',
-          description:
-            'We only use original parts or parts certified to be equivalent in quality to Apple.',
-        },
-        {
-          title: 'Express Repair',
-          description: 'Most repairs are completed on-site in under an hour.',
-        },
-        {
-          title: '6-Month Warranty',
-          description: 'All our repairs are guaranteed for 6 months, parts and labor.',
-        },
-        {
-          title: '500+ Happy Customers',
-          description: 'Over 500 customers have trusted us in Casablanca.',
-        },
-        {
-          title: 'Free Diagnostic',
-          description: 'We diagnose your iPhone for free before any repair.',
-        },
-        {
-          title: 'Expert Technicians',
-          description: 'Our team is trained and certified in iPhone repair.',
-        },
-      ],
-      stats: [
-        { value: '500+', label: 'iPhones Repaired' },
-        { value: '4.9/5', label: 'Google Rating' },
-        { value: '6 months', label: 'Warranty' },
-        { value: '1h', label: 'Average Time' },
-      ],
+      titlePrefix: 'Your',
+      titleHighlight: 'repair enquiry',
+      titleSuffix: '',
+      subtitle: 'Provide your device model and describe the issue to request a quote.',
+      features: [] as RepairInformation[],
+      stats: [] as Statistic[],
     },
     testimonials: {
       titlePrefix: 'What our',
       titleHighlight: 'customers',
       titleSuffix: 'say',
-      items: [
-        {
-          id: 1,
-          name: 'Karim B.',
-          date: 'January 15, 2026',
-          text: 'My iPhone 12 screen was cracked, fixed in 45 minutes! Fair price and careful work. Highly recommend.',
-        },
-        {
-          id: 2,
-          name: 'Sofia L.',
-          date: 'February 3, 2026',
-          text: 'Impeccable service, free diagnostic and clear explanations. My battery lasts much longer now.',
-        },
-        {
-          id: 3,
-          name: 'Mohamed R.',
-          date: 'January 20, 2026',
-          text: 'After a fall, my iPhone stopped charging. They cleaned and fixed everything in 1 hour. Perfect!',
-        },
-      ],
+      items: [] as TranslatedTestimonial[],
     },
     contact: {
       titlePrefix: 'Contact ',
@@ -331,7 +231,7 @@ export const translations = {
         emailLabel: 'Email',
         emailValue: 'contact.electrosmartphone@gmail.com',
         hoursLabel: 'Hours',
-        hoursValue: 'Mon-Sun: 9:00 AM - 7:00 PM',
+        hoursValue: 'Please call to confirm opening hours',
       },
       map: {
         expand: 'Expand',
@@ -350,9 +250,9 @@ export const translations = {
         messagePlaceholder: 'Describe your issue...',
         submit: 'Send message',
         requiredAlert: 'Please fill in all required fields',
-        successTitle: 'Your request has been sent.',
+        successTitle: 'Your message is ready for WhatsApp.',
         successSubtitle1: 'Thank you for your trust.',
-        successSubtitle2: 'We are reviewing your request and will get back to you shortly.',
+        successSubtitle2: 'Confirm sending in WhatsApp to submit your enquiry.',
         notSpecified: 'Not specified',
         notProvided: 'Not provided',
       },
@@ -368,16 +268,16 @@ export const translations = {
       },
     },
     footer: {
-      description: 'iPhone repair expert in Casablanca. Free diagnostic, certified parts.',
-      openNow: 'Open now',
+      description: 'Smartphones, accessories, computers and repairs in Casablanca.',
+      openNow: 'Call the shop',
       quickLinks: 'Quick Links',
       servicesLink: 'Services',
       testimonialsLink: 'Reviews',
       contactLink: 'Contact',
       contactTitle: 'Contact',
-      hours: 'Mon-Sun 9am-7pm',
+      hours: 'Please call to confirm opening hours',
       helpTitle: 'Need help?',
-      helpSubtitle: 'Contact us for a free diagnostic.',
+      helpSubtitle: 'Describe the issue to request a quote.',
       helpCta: 'Send a message',
       rights: 'All rights reserved.',
     },
@@ -392,104 +292,55 @@ export const translations = {
     },
     common: {
       callCta: '+212 664-671918',
-      openNow: 'مفتوح الآن',
+      openNow: 'اتصل بالمتجر',
       whatsappMessage: 'السلام عليكم، أرغب في الحصول على معلومات بخصوص إصلاح هاتفي.',
-      whatsappTooltip: '💬 تحتاج مساعدة؟',
+      whatsappTooltip: 'تحتاج مساعدة؟',
     },
     hero: {},
     services: {
       titleLine1: 'خدماتنا',
       titleLine2Highlight: 'في الإصلاح',
-      subtitle: 'إصلاحات محترفة بقطع غيار معتمدة وضمان حقيقي.',
+      subtitle: 'صف العطل واذكر طراز جهازك لطلب عرض سعر.',
       items: [
         {
           id: 1,
           title: 'تغيير الشاشة',
-          description: 'شاشة مكسورة أو لمس معطل؟ تغيير بجودة قريبة من الأصلية.',
-          features: ['ضمان 6 أشهر', 'قطع غيار معتمدة', 'إصلاح سريع'],
+          description: 'شاشة مكسورة أو مشكلة في اللمس؟ اذكر طراز هاتفك لطلب عرض سعر.',
+          features: [] as string[],
         },
         {
           id: 2,
           title: 'تغيير البطارية',
-          description: 'استرجع عمر البطارية الأصلي ببطارية جديدة ومعتمدة.',
-          features: ['ضمان 6 أشهر', 'بطارية معتمدة', 'أداء مثالي'],
+          description: 'نفاد سريع للبطارية أو توقف مفاجئ؟ صف الأعراض للمتجر.',
+          features: [] as string[],
         },
         {
           id: 3,
           title: 'إصلاح الكاميرا',
           description: 'كاميرا غير واضحة، تركيز تلقائي معطل أو عدسة متضررة؟',
-          features: ['تشخيص مجاني', 'قطع غيار أصلية', 'اختبارات شاملة'],
+          features: [] as string[],
         },
         {
           id: 4,
           title: 'تنظيف ومنافذ الشحن',
-          description: 'حل مشاكل الشحن وتنظيف محترف لمنافذ الشحن.',
-          features: ['تنظيف بالموجات فوق الصوتية', 'إصلاح المنفذ', 'ضمان الخدمة'],
+          description: 'مشكلة في الشحن أو الاتصال؟ صف العطل واذكر طراز جهازك.',
+          features: [] as string[],
         },
       ],
     },
     about: {
-      titlePrefix: 'لماذا',
-      titleHighlight: 'تختارنا',
-      titleSuffix: '؟',
-      subtitle: 'التميز في كل إصلاح، ورضا كل عميل.',
-      features: [
-        {
-          title: 'قطع غيار معتمدة',
-          description: 'نستخدم فقط قطع غيار أصلية أو معتمدة بجودة مماثلة لشركة Apple.',
-        },
-        {
-          title: 'إصلاح سريع',
-          description: 'تتم معظم الإصلاحات في أقل من ساعة، في المكان.',
-        },
-        {
-          title: 'ضمان 6 أشهر',
-          description: 'جميع إصلاحاتنا مضمونة لمدة 6 أشهر، قطع وأيدي عاملة.',
-        },
-        {
-          title: '+500 عميل راضٍ',
-          description: 'أكثر من 500 عميل وضعوا ثقتهم فينا في الدار البيضاء.',
-        },
-        {
-          title: 'تشخيص مجاني',
-          description: 'نشخص هاتفك مجانًا قبل أي إصلاح.',
-        },
-        {
-          title: 'تقنيون خبراء',
-          description: 'فريقنا مدرب ومعتمد لإصلاح هواتف آيفون.',
-        },
-      ],
-      stats: [
-        { value: '+500', label: 'هاتف تم إصلاحه' },
-        { value: '4.9/5', label: 'تقييم Google' },
-        { value: '6 أشهر', label: 'ضمان' },
-        { value: 'ساعة واحدة', label: 'الوقت المتوسط' },
-      ],
+      titlePrefix: 'طلب',
+      titleHighlight: 'إصلاح جهازك',
+      titleSuffix: '',
+      subtitle: 'اذكر طراز جهازك وصف العطل لطلب عرض سعر.',
+      features: [] as RepairInformation[],
+      stats: [] as Statistic[],
     },
     testimonials: {
       titlePrefix: 'ما يقوله',
       titleHighlight: 'عملاؤنا',
       titleSuffix: '',
-      items: [
-        {
-          id: 1,
-          name: 'كريم ب.',
-          date: '15 يناير 2026',
-          text: 'شاشة هاتفي آيفون 12 كانت مكسورة، تم إصلاحها في 45 دقيقة! سعر مناسب جدًا وعمل دقيق. أنصح بشدة.',
-        },
-        {
-          id: 2,
-          name: 'صوفيا ل.',
-          date: '3 فبراير 2026',
-          text: 'خدمة لا تشوبها شائبة، تشخيص مجاني وتوضيحات واضحة. بطاريتي تدوم أفضل بكثير الآن.',
-        },
-        {
-          id: 3,
-          name: 'محمد ر.',
-          date: '20 يناير 2026',
-          text: 'بعد سقوط، توقف هاتفي عن الشحن. قاموا بتنظيفه وإصلاحه بالكامل في ساعة واحدة. ممتاز!',
-        },
-      ],
+      items: [] as TranslatedTestimonial[],
     },
     contact: {
       titlePrefix: 'اتصل ',
@@ -505,7 +356,7 @@ export const translations = {
         emailLabel: 'البريد الإلكتروني',
         emailValue: 'contact.electrosmartphone@gmail.com',
         hoursLabel: 'ساعات العمل',
-        hoursValue: 'من الإثنين إلى الأحد: 9:00 - 19:00',
+        hoursValue: 'يرجى الاتصال لتأكيد ساعات العمل',
       },
       map: {
         expand: 'تكبير',
@@ -524,9 +375,9 @@ export const translations = {
         messagePlaceholder: 'صف مشكلتك...',
         submit: 'إرسال الرسالة',
         requiredAlert: 'يرجى ملء جميع الحقول المطلوبة',
-        successTitle: 'تم إرسال طلبك.',
+        successTitle: 'رسالتك جاهزة لواتساب.',
         successSubtitle1: 'شكرًا لثقتك.',
-        successSubtitle2: 'نحن نراجع طلبك وسنعود إليك في أقرب وقت ممكن.',
+        successSubtitle2: 'أكد الإرسال في واتساب لإرسال طلبك.',
         notSpecified: 'غير محدد',
         notProvided: 'غير محدد',
       },
@@ -542,16 +393,16 @@ export const translations = {
       },
     },
     footer: {
-      description: 'خبير في إصلاح آيفون بالدار البيضاء. تشخيص مجاني، قطع غيار معتمدة.',
-      openNow: 'مفتوح الآن',
+      description: 'هواتف ذكية وإكسسوارات وحواسيب وإصلاح في الدار البيضاء.',
+      openNow: 'اتصل بالمتجر',
       quickLinks: 'روابط سريعة',
       servicesLink: 'الخدمات',
       testimonialsLink: 'التقييمات',
       contactLink: 'اتصل بنا',
       contactTitle: 'اتصل بنا',
-      hours: 'الإثنين-الأحد 9ص-7م',
+      hours: 'يرجى الاتصال لتأكيد ساعات العمل',
       helpTitle: 'تحتاج مساعدة؟',
-      helpSubtitle: 'تواصل معنا للحصول على تشخيص مجاني.',
+      helpSubtitle: 'صف العطل لطلب عرض سعر.',
       helpCta: 'إرسال رسالة',
       rights: 'جميع الحقوق محفوظة.',
     },

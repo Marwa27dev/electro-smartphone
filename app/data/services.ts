@@ -3,27 +3,19 @@ export const services = [
     id: 1,
     title: "Changement d'Écran",
     description:
-      "Écran fissuré ou tactile défectueux ? Remplacement avec une qualité proche de l'original.",
+      "Écran fissuré ou problème tactile ? Indiquez le modèle de votre téléphone pour demander un devis.",
     image: "/images/services/ecran.png",
     icon: "Smartphone",
-    features: [
-      "Garantie 6 mois",
-      "Pièces certifiées",
-      "Réparation rapide"
-    ]
+    features: [] as string[]
   },
   {
     id: 2,
     title: "Changement de Batterie",
     description:
-      "Retrouvez l'autonomie d'origine avec une batterie neuve et certifiée.",
+      "Autonomie réduite ou arrêts inattendus ? Décrivez les symptômes au magasin.",
     image: "/images/services/batterie.png",
     icon: "Battery",
-    features: [
-      "Garantie 6 mois",
-      "Batterie certifiée",
-      "Performance optimale"
-    ]
+    features: [] as string[]
   },
   {
     id: 3,
@@ -32,23 +24,15 @@ export const services = [
       "Caméra floue, autofocus défectueux ou lentille endommagée ?",
     image: "/images/services/camera.png",
     icon: "Camera",
-    features: [
-      "Diagnostic gratuit",
-      "Pièces d'origine",
-      "Tests complets"
-    ]
+    features: [] as string[]
   },
   {
     id: 4,
     title: "Nettoyage & Connectique",
     description:
-      "Résolution des problèmes de charge et nettoyage professionnel des connecteurs.",
+      "Un problème de charge ou de connexion ? Décrivez la panne et indiquez le modèle de votre appareil.",
     image: "/images/services/connectique.png",
     icon: "Wrench",
-    features: [
-      "Nettoyage ultrason",
-      "Réparation connecteur",
-      "Garantie service"
-    ]
+    features: [] as string[]
   }
 ]

@@ -1,15 +1,15 @@
 @theme {
-  --color-primary: #1C1C1E;
-  --color-primary-light: #2C2C2E;
-  --color-primary-dark: #0A0A0B;
+  --color-primary: #FFFFFF;
+  --color-primary-light: #F5F7FB;
+  --color-primary-dark: #172033;
 
-  --color-accent: #FF6B00;
-  --color-accent-hover: #E55F00;
-  --color-accent-light: #FF8C33;
+  --color-accent: #0668F9;
+  --color-accent-hover: #0052CC;
+  --color-accent-light: #EAF2FF;
 
-  --color-text-primary: #F5F5F7;
-  --color-text-secondary: #AEAEB2;
-  --color-text-dark: #1C1C1E;
+  --color-text-primary: #172033;
+  --color-text-secondary: #526075;
+  --color-text-dark: #172033;
 
   --color-card: rgba(255,255,255,0.05);
   --color-card-hover: rgba(255,255,255,0.1);

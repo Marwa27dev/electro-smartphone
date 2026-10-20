@@ -360,7 +360,7 @@ ${wt.dateField} : ${date}`
                       <motion.a
                         whileHover={{ scale: 1.1 }}
                         whileTap={{ scale: 0.95 }}
-                        href="https://facebook.com" // Remplacez par votre lien
+                        href="https://www.facebook.com/Electro.smartphonee?mibextid=wwXIfr&rdid=ERo1DRViPgeqz9Tk&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1JjJRAL7pB%2F%3Fmibextid%3DwwXIfr%26utm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3" // Remplacez par votre lien
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 hover:bg-[#1877F2]/20 hover:border-[#1877F2]/50 transition-all text-white text-xs"
@@ -375,7 +375,7 @@ ${wt.dateField} : ${date}`
                       <motion.a
                         whileHover={{ scale: 1.1 }}
                         whileTap={{ scale: 0.95 }}
-                        href="https://instagram.com" // Remplacez par votre lien
+                        href="https://www.instagram.com/electro_smartphone1/" // Remplacez par votre lien
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 hover:bg-[#E4405F]/20 hover:border-[#E4405F]/50 transition-all text-white text-xs"

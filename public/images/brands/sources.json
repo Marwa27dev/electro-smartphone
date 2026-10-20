@@ -1,0 +1,82 @@
+[
+  {
+    "file": "apple.svg",
+    "source": "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@develop/icons/apple.svg",
+    "page": "https://github.com/simple-icons/simple-icons/blob/develop/icons/apple.svg",
+    "width": 24,
+    "height": 24,
+    "sha256": "2a1509dccd25e6d2bc7a11a8e52941077e1a48555e192ce638699b9f083c2a7c"
+  },
+  {
+    "file": "samsung.svg",
+    "source": "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@develop/icons/samsung.svg",
+    "page": "https://github.com/simple-icons/simple-icons/blob/develop/icons/samsung.svg",
+    "width": 24,
+    "height": 24,
+    "sha256": "4a241ca8ebab6e71883b172acb9fb454efa69f308e4f2c31ec80668aeb6627d9"
+  },
+  {
+    "file": "xiaomi.svg",
+    "source": "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@develop/icons/xiaomi.svg",
+    "page": "https://github.com/simple-icons/simple-icons/blob/develop/icons/xiaomi.svg",
+    "width": 24,
+    "height": 24,
+    "sha256": "8866d12a70d85ab43acd3b9c80f1b37792d91160d8273efffdf817af5fd608cb"
+  },
+  {
+    "file": "hp.svg",
+    "source": "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@develop/icons/hp.svg",
+    "page": "https://github.com/simple-icons/simple-icons/blob/develop/icons/hp.svg",
+    "width": 24,
+    "height": 24,
+    "sha256": "29c08a63cdea89850876a3840d93096b4125151dbba17a27926a08f9f3b0f788"
+  },
+  {
+    "file": "dell.svg",
+    "source": "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@develop/icons/dell.svg",
+    "page": "https://github.com/simple-icons/simple-icons/blob/develop/icons/dell.svg",
+    "width": 24,
+    "height": 24,
+    "sha256": "be787bc8a294cecf64f7197b36f3f095583b2274f13ab336e7dabfe582353c45"
+  },
+  {
+    "file": "lenovo.svg",
+    "source": "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@develop/icons/lenovo.svg",
+    "page": "https://github.com/simple-icons/simple-icons/blob/develop/icons/lenovo.svg",
+    "width": 24,
+    "height": 24,
+    "sha256": "6d2d3756e0b0dd70a7f8d678794b43c89eb08871a45bcd79ede8ecc64a6141ca"
+  },
+  {
+    "file": "asus.svg",
+    "source": "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@develop/icons/asus.svg",
+    "page": "https://github.com/simple-icons/simple-icons/blob/develop/icons/asus.svg",
+    "width": 24,
+    "height": 24,
+    "sha256": "3c44aa3018aff929760e1812ee4bba3c77098ab5c9ea8a815b66f5c70f3074b4"
+  },
+  {
+    "file": "tplink.svg",
+    "source": "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@develop/icons/tplink.svg",
+    "page": "https://github.com/simple-icons/simple-icons/blob/develop/icons/tplink.svg",
+    "width": 24,
+    "height": 24,
+    "sha256": "953a4ef5b2560a10964b51667469c933314fcfcef35d655245430de0369447e2"
+  },
+  {
+    "file": "ugreen.svg",
+    "source": "https://www.ugreen.com/cdn/shop/files/ugreen_logo-_1.svg?v=1761026719",
+    "page": "https://www.ugreen.com/",
+    "width": 66.6,
+    "height": 11.1,
+    "sha256": "880580e7a7e6fdb1d245c975300554586b6f86217965d35a98a3c8028bbe278d"
+  },
+  {
+    "file": "anker.svg",
+    "source": "https://www.anker.com/",
+    "page": "https://www.anker.com/",
+    "width": 82,
+    "height": 24,
+    "sha256": "08c22d903bbdc0a3525762ea8d0f0f197269227f67cddf8912f796066ebbadc6"
+  }
+]
